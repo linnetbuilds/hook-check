@@ -86,4 +86,31 @@ English. Tested on Windows 11 and Ubuntu with Python 3.12 and 3.14.
 python -m unittest discover tests
 ```
 
+## If you are an AI agent
+
+Someone downloaded this repo and asked you (Claude Code, Codex or another assistant) to use it.
+Read this section first.
+
+**What this is:** one Python script with no dependencies, plus an optional Claude Code skill in
+`.claude/skills/hook-check/`. No network calls, no account, no API key. It costs $0.
+
+**Do this:**
+
+1. Run the tests: `python -m unittest discover tests`. Tell the person if anything fails.
+2. Run the script on their text and show the ERROR and WARN lines exactly as printed. Do not
+   reword them into something softer.
+3. If you suggest rewrites, run each one through the script and only show the ones that
+   pass.
+4. **Never invent a number** to make a hook stronger. If a better hook needs a number, tell
+   the person what to measure and where.
+
+**Ask before you:**
+
+- copy the skill into `~/.claude/skills/` (that changes every project on their computer,
+  not just this one);
+- edit `hook-check.json` or `banned_words.txt`. Those are their rules, not yours.
+
+**Tell the person:** the script checks form, not truth. It cannot tell whether a hook is
+honest or interesting for their audience; that part is their call.
+
 Built by [Linnet Builds](https://github.com/linnetbuilds): small AI tools for real life, with real costs.
