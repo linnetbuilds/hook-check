@@ -1,7 +1,7 @@
 # hook-check
 
 My YouTube Shorts that opened on an empty title card kept about 5% of viewers. The one that
-showed the finished result in the first second kept 55%. Same channel, same month.
+showed the finished result in the first second kept 55%. Same channel, same 90 days.
 
 The first line decides almost everything. hook-check catches the boring mistakes in it before
 you post: too many words, a slow opener, AI-sounding phrases, dashes, a caption whose point is
