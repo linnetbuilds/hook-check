@@ -1,0 +1,11 @@
+{
+  "hook_max_words": 8,
+  "caption_preview_chars": 125,
+  "max_hashtags": 5,
+  "max_emoji": 3,
+  "reading_grade": 8.0,
+  "require_cost": false,
+  "highlight": null,
+  "forbid_dashes": true,
+  "banned_words_file": "banned_words.txt"
+}

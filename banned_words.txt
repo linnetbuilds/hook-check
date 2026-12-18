@@ -1,0 +1,7 @@
+# One phrase per line. Lines starting with # are ignored.
+# A phrase in "double quotes" inside your text counts as a mention and is not flagged.
+# Replace these examples with the phrases you never want to post.
+you won't believe
+secret hack
+in today's fast-paced world
+link in bio below
